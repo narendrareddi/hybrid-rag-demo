@@ -1,0 +1,26 @@
+[
+  {
+    "query": "What does Hull All-Risk coverage include?",
+    "relevant_doc_ids": ["doc-001"]
+  },
+  {
+    "query": "How do I file a claim for hull damage?",
+    "relevant_doc_ids": ["doc-002"]
+  },
+  {
+    "query": "What's the difference between third-party liability and passenger liability?",
+    "relevant_doc_ids": ["doc-003"]
+  },
+  {
+    "query": "What is War Risk coverage and when do operators need it?",
+    "relevant_doc_ids": ["doc-004"]
+  },
+  {
+    "query": "What documents are required for a new underwriting submission?",
+    "relevant_doc_ids": ["doc-005"]
+  },
+  {
+    "query": "Compare hull coverage and liability coverage",
+    "relevant_doc_ids": ["doc-001", "doc-003"]
+  }
+]
